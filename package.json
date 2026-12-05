@@ -26,9 +26,9 @@
     "e2e": "npm --prefix e2e test"
   },
   "devDependencies": {
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "dependency-cruiser": "^18.9.0",
-    "mongodb-memory-server": "^11.3.0",
+    "mongodb-memory-server": "^11.4.0",
     "prettier": "^3.10.1",
     "typescript": "^5.9.3"
   }

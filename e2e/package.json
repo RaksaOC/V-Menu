@@ -11,11 +11,11 @@
     "lighthouse": "node scripts/lighthouse.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "^1.65.1",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "^1.65.2",
     "@types/pngjs": "^6.0.5",
-    "axe-core": "4.14.0",
-    "jose": "^6.2.18",
+    "axe-core": "4.14.1",
+    "jose": "^6.2.19",
     "jsqr": "^1.4.0",
     "lighthouse": "13.6.0",
     "pngjs": "^7.0.0",
