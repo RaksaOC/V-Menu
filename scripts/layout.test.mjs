@@ -119,7 +119,7 @@ test("CODEOWNERS paths exist", () => {
 });
 
 test("path filters in workflows point at real files", () => {
-    for (const wf of ["deploy-test.yml", "monitoring.yml"]) {
+    for (const wf of ["deploy-test.yml"]) {
         const text = read(`.github/workflows/${wf}`);
         for (const [, p] of text.matchAll(/^ {6}- "([^"]+)"$/gm)) {
             const fixed = p.replace(/\/\*\*$/, "");

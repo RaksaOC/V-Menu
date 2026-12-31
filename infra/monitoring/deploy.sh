@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # SC2153: SSH_HOST and the other inputs come from the environment.
 # shellcheck disable=SC2153
-# V-Menu monitoring: the GitHub Actions side of a deploy, called by
-# .github/workflows/monitoring.yml. It follows the same pattern as infra/deploy/ci-deploy.sh:
+# V-Menu monitoring: the GitHub Actions side of a deploy. Nothing calls it since its workflow was
+# removed. It follows the same pattern as infra/deploy/ci-deploy.sh:
 # write the env file from GitHub secrets, copy the files over SSH, start them there.
 #
 # Inputs, all as environment variables:
