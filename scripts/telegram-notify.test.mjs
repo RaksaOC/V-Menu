@@ -66,7 +66,7 @@ test("a deploy that starts is announced; a check that starts is not", () => {
     assert.equal(notify.shouldNotify("requested", started()), true);
     assert.equal(notify.shouldNotify("requested", started({ name: "Rollback", event: "workflow_dispatch" })), true);
     assert.equal(notify.shouldNotify("requested", started({ name: "CI" })), false);
-    assert.equal(notify.shouldNotify("requested", started({ name: "Monitoring", event: "pull_request" })), false, "a PR only validates");
+    assert.equal(notify.shouldNotify("requested", started({ name: "Deploy test", event: "pull_request" })), false, "a PR only validates");
 });
 
 test("failures always send; cancelled checks, skipped runs and Dependabot's green runs don't", () => {

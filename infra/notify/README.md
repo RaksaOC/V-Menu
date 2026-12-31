@@ -4,7 +4,7 @@ The V-Menu bot (`@VMenuServerBot`) posts to the team's Telegram chat when:
 
 | Source | Messages |
 |---|---|
-| Release, Deploy, Rollback, Monitoring | 🚀 when they start, then ✅ ❌ ⏹️ ⏱️ when they end |
+| Release, Deploy, Rollback | 🚀 when they start, then ✅ ❌ ⏹️ ⏱️ when they end |
 | CI, Code scanning, Deploy test | ✅ or ❌ when they end |
 | Grafana alerts | server down, high CPU, low disk, errors, slow requests and the rest of `infra/monitoring/alerts` |
 

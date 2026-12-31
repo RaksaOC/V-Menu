@@ -10,7 +10,7 @@ import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
 /** Pipelines that change the server: their start is announced as well as their result. */
-export const SERVER_PIPELINES = ["Release", "Deploy", "Rollback", "Monitoring"];
+export const SERVER_PIPELINES = ["Release", "Deploy", "Rollback"];
 /** Checks that a newer push cancels on purpose, so a cancelled run is not news. */
 const QUIET_WHEN_CANCELLED = ["CI", "Code scanning", "Deploy test"];
 

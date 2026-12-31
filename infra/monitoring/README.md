@@ -1,5 +1,7 @@
 # V-Menu monitoring
 
+> **Switched off since 31 December 2026.** The agent is no longer on the server, and the workflow that deployed it is gone. The files are kept for reference.
+
 One small agent on the server collects metrics and logs once a minute and sends them to Grafana Cloud. Prometheus, Loki and Grafana run in the cloud, so nothing heavy runs on the server.
 
 ```
@@ -37,7 +39,7 @@ On the test laptop the agent and its helpers use about 130 MB of memory in total
 | `container-stats.mjs` | Small exporter for container and disk metrics |
 | `dashboards/`, `alerts/` | Grafana dashboards and alert rules as JSON |
 | `import-grafana.mjs` | Loads the dashboards and alert rules into Grafana |
-| `deploy.sh` | Deploys the agent over SSH, called by `.github/workflows/monitoring.yml` |
+| `deploy.sh` | Deploys the agent over SSH. Nothing calls it any more |
 
 ## Run it on a laptop
 
@@ -68,9 +70,9 @@ These steps are for the repo owner, and each is needed only once:
    ```
 2. In Grafana Cloud, create a separate token for the server (scopes `metrics:write` and `logs:write`).
 3. In GitHub, go to **Settings > Environments > staging** and add these secrets: `GRAFANA_PROM_URL`, `GRAFANA_PROM_USER`, `GRAFANA_LOKI_URL`, `GRAFANA_LOKI_USER`, `GRAFANA_CLOUD_TOKEN`.
-4. Merge the PR into `staging`, or run the **Monitoring** workflow from the Actions tab on `staging`.
+4. Bring back `.github/workflows/monitoring.yml` from the git history and merge it into `staging`.
 
-After that, every merge into `staging` that changes this folder redeploys the agent. Both the staging and production stacks must already exist on the server.
+Both the staging and production stacks must already exist on the server.
 
 ## Load the dashboards and alerts
 
